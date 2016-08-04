@@ -15,6 +15,10 @@ When the program finds such a definition in the equations script it, it checks w
 `bin/apple` requires one parameter, which is the path to the script file that contains all the equations it has to solve.
 In a script file one uses **one equation per line** with the equation syntax described above.
 
+```
+bin/apple <equations script>
+```
+
 ## Example
 
 Assume we have the two following equations (LaTeX notation)
