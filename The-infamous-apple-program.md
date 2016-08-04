@@ -1,5 +1,3 @@
-# The infamous apple program
-
 In addition to the REPL construct program, there is `bin/apple` that allows you to solve a set of equations concurrently for coefficients. 
 
 ## Syntax
